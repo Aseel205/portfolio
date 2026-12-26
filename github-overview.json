@@ -1,10 +1,10 @@
 {
   "profile": {
     "login": "Aseel205",
-    "name": "Aseel Biadsy",
+    "name": "Asil Biadsy",
     "avatarUrl": "https://avatars.githubusercontent.com/u/178262228?v=4",
     "htmlUrl": "https://github.com/Aseel205",
-    "bio": "Computer Science student at Ben-Gurion University with hands-on experience in C++, Java, Python, JavaScript/TypeScript, and Scheme.",
+    "bio": "Computer Science graduate from Ben-Gurion University | Exploring distributed systems, AI, cloud computing and software engineering through personal projects.",
     "publicRepos": 16,
     "followers": 7,
     "following": 10,
@@ -49,5 +49,5 @@
     }
   ],
   "fetchedAt": "2026-08-15T11:18:27.488Z",
-  "stale": false
+  "stale": true
 }
