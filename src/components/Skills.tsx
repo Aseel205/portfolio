@@ -14,66 +14,15 @@ import {
 
 const Skills = () => {
   const skillCategories = [
-    {
-      title: "Programming & Development",
-      icon: Code,
-      skills: ["C", "C++", "Python", "Java", "JavaScript", "TypeScript", "Scheme", "Assembly"],
-      color: "tech-glow"
-    },
-    {
-      title: "System Programming",
-      icon: Cpu,
-      skills: ["Linux", "Multithreading", "Embedded Systems", "Compilation Principles", "Performance Optimization"],
-      color: "accent-purple"
-    },
-    {
-      title: "Machine Learning",
-      icon: Brain,
-      skills: [
-        "Advanced university-level ML course",
-        "Model Training", 
-        "Deep Learning", 
-        "Semantic Analysis", 
-        "Classification"
-      ],
-      color: "primary"
-    },
-    {
-      title: "Networking",
-      icon: Network,
-      skills: ["HTTP", "Sockets", "FTP", "TCP/UDP", "Client-Server Models", "IP"],
-      color: "green-400"
-    },
-    {
-      title: "Frontend",
-      icon: Globe,
-      skills: ["HTML", "React", "Responsive Design", "UI/UX"],
-      color: "blue-400"
-    },
-    {
-      title: "Backend",
-      icon: Server,
-      skills: [".NET Core", "Node.js", "PostgreSQL", "REST APIs", "Database Design", "Microservices"],
-      color: "orange-400"
-    },
-    {
-      title: "Cloud & DevOps",
-      icon: Cloud,
-      skills: ["AWS", "Docker", "Kubernetes", "Distributed Systems", "CI/CD"],
-      color: "cyan-400"
-    },
-    {
-      title: "Architecture",
-      icon: Building,
-      skills: ["OOP", "Functional Programming", "System Design", "Microservices", "Scalability"],
-      color: "purple-400"
-    },
-    {
-      title: "Version Control",
-      icon: GitBranch,
-      skills: ["Git", "GitHub", "Collaboration", "Code Reviews", "Branching Strategies"],
-      color: "red-400"
-    }
+    { title: "Programming", icon: Code, skills: ["Java", "Python", "C", "C++", "TypeScript"], color: "tech-glow" },
+    { title: "Backend & Distributed Systems", icon: Server, skills: ["Spring Boot", "REST APIs", "Microservices", "Kafka", "Asynchronous Processing"], color: "accent-purple" },
+    { title: "AI & Agent Engineering", icon: Brain, skills: ["LLM APIs", "MCP", "Agent Orchestration", "Structured Outputs", "Vertex AI"], color: "primary" },
+    { title: "Search & Retrieval", icon: Network, skills: ["BM25", "Reranking", "Query Expansion", "OpenSearch", "Embeddings"], color: "green-400" },
+    { title: "Data & Storage", icon: Building, skills: ["PostgreSQL", "Redis", "MongoDB", "Database Design"], color: "blue-400" },
+    { title: "Cloud & DevOps", icon: Cloud, skills: ["AWS", "SQS", "S3", "Docker", "Kubernetes", "CI/CD", "Harness"], color: "cyan-400" },
+    { title: "Reliability & Observability", icon: Cpu, skills: ["Datadog", "Sentry", "Coralogix", "LangSmith", "Production On-Call"], color: "orange-400" },
+    { title: "Software Engineering", icon: GitBranch, skills: ["Git", "GitHub", "Code Reviews", "Unit & Integration Testing", "System Design"], color: "purple-400" },
+    { title: "Additional Experience", icon: Globe, skills: ["React", "Node.js", "Linux", "Multithreading", "MapReduce"], color: "red-400" }
   ];
 
   const containerVariants = {
@@ -123,7 +72,7 @@ const Skills = () => {
                 <motion.div key={category.title} variants={itemVariants}>
                   <Card className="p-6 h-full bg-card/50 backdrop-blur-sm border-border/20 shadow-card hover:shadow-glow transition-all duration-300 group">
                     <div className="flex items-center mb-4">
-                      <IconComponent className={`h-8 w-8 text-${category.color} mr-3 group-hover:scale-110 transition-transform duration-300`} />
+                      <IconComponent className={`h-8 w-8 ${({ 'tech-glow': 'text-tech-glow', 'accent-purple': 'text-accent-purple', 'primary': 'text-primary', 'green-400': 'text-green-400', 'blue-400': 'text-blue-400', 'cyan-400': 'text-cyan-400', 'orange-400': 'text-orange-400', 'purple-400': 'text-purple-400', 'red-400': 'text-red-400' })[category.color]} mr-3 group-hover:scale-110 transition-transform duration-300`} />
                       <h3 className="text-xl font-semibold text-foreground group-hover:text-tech-glow transition-colors duration-300">
                         {category.title}
                       </h3>

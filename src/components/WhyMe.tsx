@@ -30,19 +30,19 @@ const WhyMe = () => {
     {
       title: "Backend & Systems Engineering Focus",
       icon: Target,
-      text: "Hands-on experience building scalable backend systems, cloud-native architectures, and distributed pipelines using C/C++, Python, Java, .NET, and AWS.",
+      text: "I build and operate distributed Java and Python backend services, bringing together AI integrations, data retrieval, and reliable APIs.",
       color: "text-primary"
     },
     {
       title: "Problem Solver & Fast Learner",
       icon: Rocket,
-      text: "I thrive on challenging engineering problems — from kernel-level debugging in xv6 to high-performance MapReduce systems and cloud microservices.",
+      text: "I enjoy understanding complex systems, debugging production issues, and improving reliability with tests, observability, and practical engineering decisions.",
       color: "text-accent-purple"
     },
     {
       title: "Leadership & Collaboration",
       icon: Sparkles,
-      text: "Strong communicator and mentor — guided 22 students in Data Structures while driving teamwork, clarity, and continuous improvement.",
+      text: "I collaborate across engineering teams, review code, and enjoy mentoring. I have guided 22 students in Data Structures.",
       color: "text-yellow-400"
     }
   ];

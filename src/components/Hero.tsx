@@ -62,7 +62,7 @@ const Hero = () => {
             <div className="w-72 h-72 rounded-full overflow-hidden border-4 border-primary shadow-intense">
               <img
                 src={aseelProfile}
-                alt="Aseel Biadsy"
+                alt="Asil Biadsy"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -77,7 +77,7 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.3 }}
               className="text-5xl lg:text-7xl font-bold mb-4"
             >
-              <span className="text-foreground">Aseel</span>
+              <span className="text-foreground">Asil</span>
               <br />
               <span className="text-tech-glow">Biadsy</span>
             </motion.h1>
@@ -88,7 +88,7 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-xl lg:text-2xl text-muted-foreground mb-8 max-w-2xl"
             >
-              Junior Software Engineer | Backend, Cloud Systems & AI Developer
+              Backend Software Engineer at Gong | AI Applications
             </motion.p>
 
             <motion.p
@@ -97,8 +97,7 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.5 }}
               className="text-lg text-muted-foreground mb-10 max-w-2xl"
             >
-              Computer Science graduate from Ben-Gurion University passionate about solving 
-              real-world problems through efficient, scalable systems and intelligent software.
+              I build distributed backend services and AI-powered applications in Java and Python, with a focus on search, retrieval, agentic workflows, and reliable production systems.
             </motion.p>
 
             <motion.div

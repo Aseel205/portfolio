@@ -35,7 +35,7 @@ const About = () => {
               About <span className="text-tech-glow">Me</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Software engineer specializing in backend engineering, distributed systems, cloud-native architectures, and intelligent technologies.
+              Backend software engineer at Gong, working on AI applications, distributed services, and production reliability.
             </p>
           </motion.div>
 
@@ -49,23 +49,18 @@ const About = () => {
                 </h3>
 
                 <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                  I’m a Computer Science graduate from 
-                  <span className="text-tech-glow font-semibold"> Ben-Gurion University</span> 
-                  with a <span className="text-primary font-semibold">GPA of 88</span>. My experience spans
-                  <span className="text-tech-glow"> backend engineering, distributed systems, systems programming, and cloud computing</span>.
+                  I’m a Backend Software Engineer at <span className="text-tech-glow font-semibold">Gong</span>, working in the AI Applications group.
+                  I build services that help AI agents retrieve useful information, reason over conversations, and automate business workflows.
                 </p>
 
                 <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                  I build reliable, high-performance software using 
-                  <span className="text-primary"> C/C++, Python, Java, JavaScript, React, Node.js, .NET Core</span>, 
-                  and cloud platforms such as <span className="text-accent-purple">AWS</span>.  
-                  I’m passionate about <span className="text-tech-glow">scalability, clean architecture, and efficient system design</span>.
+                  My day-to-day work centers on <span className="text-primary">Java, Python, Spring Boot, and distributed systems</span>.
+                  I enjoy API design, search and retrieval, model integrations, testing, and keeping software reliable in production.
                 </p>
 
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  I enjoy solving complex engineering challenges — from kernel-level work in xv6,
-                  to MapReduce pipelines on AWS, to cloud-native microservices. 
-                  Every problem is an opportunity to optimize, innovate, and build better systems.
+                  I hold a B.Sc. in Computer Science from <span className="text-tech-glow">Ben-Gurion University</span> (GPA 88).
+                  Beyond my work, I enjoy building technical projects, learning about systems architecture, and mentoring aspiring engineers.
                 </p>
               </Card>
             </motion.div>
@@ -89,10 +84,10 @@ const About = () => {
               <Card className="p-6 bg-card/50 backdrop-blur-sm border-border/20 shadow-card hover:shadow-glow transition-all duration-300">
                 <div className="flex items-center mb-4">
                   <Award className="h-8 w-8 text-yellow-400 mr-3" />
-                  <h4 className="text-xl font-semibold text-foreground">Place-IL Talent Pool</h4>
+                  <h4 className="text-xl font-semibold text-foreground">Professional Experience</h4>
                 </div>
                 <p className="text-muted-foreground">
-                  Selected for Israel’s national talent pool for software engineers, providing a direct pipeline to top tech internships.
+                  Backend Software Engineer at Gong since January 2026, working across AI-powered backend products, conversation intelligence, and production systems.
                 </p>
               </Card>
 
