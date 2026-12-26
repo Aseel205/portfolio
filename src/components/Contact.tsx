@@ -15,8 +15,8 @@ const Contact = () => {
     {
       icon: Linkedin,
       title: "LinkedIn",
-      value: "aseel-biadsy",
-      href: "https://www.linkedin.com/in/aseel-biadsy-9b5792303/",
+      value: "asil-biadsy",
+      href: "https://www.linkedin.com/in/asil-biadsy/",
       color: "blue-500"
     },
     {
@@ -76,7 +76,7 @@ const Contact = () => {
               Let's <span className="text-tech-glow">Connect</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Ready to collaborate on innovative projects or discuss opportunities in software development
+              Always happy to connect with engineers, exchange ideas, and discuss software engineering and AI.
             </p>
           </motion.div>
 
@@ -125,9 +125,7 @@ const Contact = () => {
                   Ready to Build Something Amazing?
                 </h3>
                 <p className="text-muted-foreground mb-8 leading-relaxed">
-                  I'm actively seeking opportunities in software development, 
-                  system programming, and full-stack development. Let's discuss how 
-                  I can contribute to your team's success.
+                  I enjoy connecting with people who build thoughtful software, exchanging ideas about backend systems and AI, and learning from other engineers.
                 </p>
                 
                 <div className="space-y-4">
@@ -149,7 +147,7 @@ const Contact = () => {
                     className="w-full text-lg"
                     asChild
                   >
-                    <a href="https://www.linkedin.com/in/aseel-biadsy-9b5792303/" target="_blank" rel="noopener noreferrer">
+                    <a href="https://www.linkedin.com/in/asil-biadsy/" target="_blank" rel="noopener noreferrer">
                       <Linkedin className="mr-2 h-5 w-5" />
                       Connect on LinkedIn
                     </a>
@@ -159,24 +157,24 @@ const Contact = () => {
 
               <Card className="p-8 bg-card/30 backdrop-blur-sm border-border/20 shadow-card">
                 <h4 className="text-xl font-semibold text-foreground mb-4">
-                  What I'm Looking For
+                  What I'm Interested In
                 </h4>
                 <ul className="space-y-3 text-muted-foreground">
                   <li className="flex items-center">
                     <div className="w-2 h-2 bg-tech-glow rounded-full mr-3" />
-                    software Engineering Roles 
+                    Backend and Distributed Systems
                   </li>
                   <li className="flex items-center">
                     <div className="w-2 h-2 bg-accent-purple rounded-full mr-3" />
-                    System Programming Positions
+                    AI and Agent Engineering
                   </li>
                   <li className="flex items-center">
                     <div className="w-2 h-2 bg-primary rounded-full mr-3" />
-                    Full-Stack Development Roles
+                    Software Design and Reliability
                   </li>
                   <li className="flex items-center">
                     <div className="w-2 h-2 bg-green-400 rounded-full mr-3" />
-                    Cloud & Embedded Opportunities
+                    Cloud Infrastructure and Mentorship
                   </li>
                 </ul>
               </Card>
@@ -189,7 +187,7 @@ const Contact = () => {
             className="text-center mt-16 pt-8 border-t border-border/20"
           >
             <p className="text-muted-foreground">
-              © 2025 Aseel Biadsy. Built with React, TypeScript, and ❤️
+              © {new Date().getFullYear()} Asil Biadsy. Built with React, TypeScript, and ❤️
             </p>
             <p className="text-sm text-muted-foreground mt-2">
               "Every challenge is an opportunity to optimize, innovate, and learn."

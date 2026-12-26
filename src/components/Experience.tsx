@@ -1,88 +1,48 @@
 import { motion } from 'framer-motion';
 import { Card } from '@/components/ui/card';
-import { GraduationCap, Award, Users, Heart } from 'lucide-react';
+import { GraduationCap, Award } from 'lucide-react';
 
 const Experience = () => {
   const timeline = [
     {
-      year: "2022-2025",
-      title: "B.Sc. Computer Science",
-      organization: "Ben-Gurion University",
-      type: "education",
-      icon: GraduationCap,
-      description: "Comprehensive computer science education with focus on systems programming, algorithms, and software engineering.",
-      highlights: [
-        "GPA: 88.4",
-        "Expected Graduation: 2025",
-        "Specialization in Systems & ML",
-        "Advanced coursework in distributed systems"
-      ],
+      year: "January 2026 – Present",
+      title: "Backend Software Engineer",
+      organization: "Gong · AI Applications",
+      type: "experience",
+      icon: Award,
+      description: "Develop AI-powered backend products in Java and Python. Work across conversation intelligence, agent tooling, retrieval, and reliable distributed services.",
+      highlights: ["Agentic workflows and LLM integrations", "Search, retrieval and permission-aware APIs", "Event-driven business automations", "Production on-call, testing and code review"],
       color: "tech-glow"
     },
-    {
-      year: "2024-2025",
-      title: "Academic Mentor",
-      organization: "Ben-Gurion University",
-      type: "experience",
-      icon: Award,
-      description: "Guided and mentored fellow students in computer science coursework and academic development.",
-      highlights: [
-        "Mentored 20+ students",
-        "Improved student success rates",
-        "Conducted tutoring sessions",
-        "Developed learning materials"
-      ],
-      color: "accent-purple"
-    },
-    {
-      year: "2025",
-      title: "Place-IL Talent Pool – Development Track",
-      organization: "Place-IL (National Tech Program)",
-      type: "experience",
-      icon: Award,
-      description:
-        "Selected for Israel’s national talent pool for software engineering candidates, providing structured pathways to top tech internships.",
-      highlights: [
-        "Accepted under the Development Track",
-        "Highly selective national program",
-        "Bridges candidates to industry internships",
-        "Professional evaluations & technical screening"
-      ],
-      color: "yellow-400"
-    },
-
     {
       year: "2025",
       title: "MST Java Microservices & DevOps Program",
       organization: "MST Training Center",
       type: "education",
       icon: GraduationCap,
-      description:
-        "Completing a 4.5-month intensive program focused on backend development, microservices, and DevOps tooling.",
-      highlights: [
-        "300+ hours of hands-on training",
-        "Spring Boot & Java backend development",
-        "Microservices architecture",
-        "Docker, Kubernetes, SQL/MongoDB, Kafka",
-      ],
+      description: "Completed a 300-hour program focused on backend development, microservices, and DevOps.",
+      highlights: ["Java and Spring Boot", "Kafka and asynchronous processing", "Docker and Kubernetes", "Microservices capstone"],
       color: "blue-400"
     },
-    
-  
     {
-      year: "Ongoing",
-      title: "Personal Development",
-      organization: "Continuous Learning",
-      type: "personal",
-      icon: Heart,
-      description: "Committed to continuous growth through fitness, learning, and skill development.",
-      highlights: [
-        "Regular gym training",
-        "Open source contributions",
-        "Technical blog writing",
-        "Industry networking"
-      ],
-      color: "red-400"
+      year: "2024–2025",
+      title: "Academic Mentor",
+      organization: "Ben-Gurion University",
+      type: "experience",
+      icon: Award,
+      description: "Mentored 22 students in Data Structures through weekly Q&A sessions and exam preparation.",
+      highlights: ["Data structures and algorithms", "Mentorship and collaboration"],
+      color: "accent-purple"
+    },
+    {
+      year: "2022–2025",
+      title: "B.Sc. Computer Science",
+      organization: "Ben-Gurion University",
+      type: "education",
+      icon: GraduationCap,
+      description: "Computer science education with a focus on systems programming, algorithms, and software engineering.",
+      highlights: ["GPA: 88", "Algorithms: 100", "Distributed Programming: 94", "Operating Systems: 91"],
+      color: "primary"
     }
   ];
 

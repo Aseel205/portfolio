@@ -32,7 +32,7 @@ const Projects = () => {
         "Microservices"
       ],
       icon: Bell,
-      github: "https://github.com/Aseel205/AlertHub",
+      github: "https://github.com/Aseel205/AlertHub-Smart-Notification-Evaluation-Platform",
       features: [
         "Event-driven architecture with Kafka",
         "Microservices-based system design",
@@ -141,15 +141,15 @@ const Projects = () => {
     {
       title: "Deep Learning Action Segmentation (Video Workflow Analysis)",
       description:
-        "Deep learning pipeline for segmenting and classifying actions in workflow videos, including preprocessing, feature extraction, training, and evaluation.",
+        "Team project adapting a deep learning workflow for video action segmentation, including preprocessing, training, and evaluation.",
       techStack: ["Python", "Computer Vision", "Machine Learning", "Deep Learning"],
       icon: Brain,
-      github: "https://github.com/Aseel205/Video-Action-Segmentation",
+      github: "https://github.com/Aseel205/Action-Segmentation-image-processing",
       features: [
         "Video preprocessing & labeling",
         "Feature extraction pipeline",
         "Deep learning training & evaluation",
-        "Accurate temporal segmentation"
+        "Temporal segmentation evaluation"
       ],
       color: "purple-400",
       category: "Machine Learning & Data"
@@ -174,22 +174,6 @@ const Projects = () => {
     // ============================
     // FULL STACK DEVELOPMENT
     // ============================
-    {
-      title: "After-School Courses Multi-Tenant SaaS",
-      description:
-        "Full commercial SaaS platform built with microservices and tenant isolation, supporting scheduling, teachers, students, notifications, and cloud deployment.",
-      techStack: [".NET Core 7", "React", "PostgreSQL", "Docker", "AWS", "Microservices"],
-      icon: Server,
-      github: "https://github.com/Aseel205/After-School-SaaS",
-      features: [
-        "Multi-tenant architecture",
-        "Real-time notifications",
-        "Advanced scheduling system",
-        "Cloud-native deployment"
-      ],
-      color: "tech-glow",
-      category: "Backend & Microservices"
-    },
     {
       title: "Notes Manager (MERN Stack)",
       description:
